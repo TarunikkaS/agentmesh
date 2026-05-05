@@ -258,6 +258,14 @@ The architecture is provider-agnostic — OpenAI and Claude adapters can be drop
 
 ---
 
+<img width="1294" height="834" alt="image" src="https://github.com/user-attachments/assets/59e9850d-e553-4989-bc28-cbeb7f7ff46f" />
+<img width="231" height="532" alt="image" src="https://github.com/user-attachments/assets/e024675b-1263-4c77-a3a7-9e9de847ff3e" />
+<img width="1398" height="763" alt="image" src="https://github.com/user-attachments/assets/ceecdcf5-c55f-4a36-b82f-81e6d84486a0" />
+<img width="1192" height="483" alt="image" src="https://github.com/user-attachments/assets/56ec1c96-d75e-478a-b9ee-f1c9390e94cd" />
+
+
+
+
 ## Troubleshooting
 
 **"No providers available" error**
